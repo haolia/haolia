@@ -2,14 +2,20 @@
 ### **I live to solve problems using analytics!** 
 
 [<img align="right" height="350" alt="🦑" src="https://user-images.githubusercontent.com/36781269/160224716-f0bfcf30-4ce2-4926-b753-e465492fbb78.png">](#)  
-   
-#### <p align="justified">  📊 I attained my Bachelor of **Geophysical Engineering** in **Universitas Pertamina** in 2020. Through the experience of doing my final project before graduation, with the title: **"The Tectonic Pattern of the Sunda-Banda Arc Transition Zone based on Double Difference Tomography"**, I found myself naturally drawn towards data science through my passion for data and statistics. For me, data analysis is a way to identify patterns, detect key issues among outliers and tell valuable stories to make an impact. That's why in 2021, I decided to go deep and move on to data science! 
+### [![wave](https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif)](https://github.com/)
 
-#### <p align="justified"> ✍️ To improve my knowledge as a data scientist, I'm pursuing Bootcamp Data Science Rakamin Academy, where I have developed skills in statistical analysis and computer programming.
-   
+# Welcome to my GitHub!
+
+I am a **Direct Ph.D. student in Geophysics at King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia**, with a research focus on **seismology, earthquake ground motion, seismic hazard, and machine learning**.
+
+My current work focuses on developing and applying **data-driven and deep-learning methods** to understand and model earthquake ground motions, with potential applications in **seismic hazard assessment and risk mitigation for the oil and gas industry**.
+
+I am also interested in **passive seismic methods, computational geophysics, signal processing, and scientific programming**. Through my research and projects, I use programming and data science to solve problems related to earthquake data and geophysical analysis.
+
+I am continuously improving my skills in **Python, machine learning, deep learning, data analysis, and scientific computing**, while working toward developing practical and reliable computational solutions for Earth science challenges.
 
 
-#### <p align="justified"> ✨ I rely on using SQL to obtain and prepare my data, heavily utilizing Python to clean, analyze, visualize and perform machine learning on big data sets. 
+
 
 
 
@@ -17,7 +23,6 @@
    #### :smiley: :smiley: **Fun facts:**
 
    ##### ✨ Spend hours to beautify my code and GitHub markdown because my OCD cannot stand reading sloppy documentation.
-   ##### 😲 I don’t trust people who write SQL queries in lowercase.
    ##### 📈 Interested in Predictive Analytics, Machine Learning and applying statistical models to solve interesting business problems.
    
    :thought_balloon: Quotes I Lived By: 
