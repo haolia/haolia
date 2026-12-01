@@ -1,5 +1,5 @@
-#  <p align="center">  :wave::wave:         Hello, I’m Haolia     :ok_woman:
-### **I live to solve problems using analytics!** 
+#  <p align="center">      Hello, I’m Haolia     :ok_woman:
+
 
 [<img align="right" height="350" alt="🦑" src="https://user-images.githubusercontent.com/36781269/160224716-f0bfcf30-4ce2-4926-b753-e465492fbb78.png">](#)  
 ### [![wave](https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif)](https://github.com/)
